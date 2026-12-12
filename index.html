@@ -3,41 +3,72 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nabi -- Asistente de voz para back-office</title>
+<title>Aliado -- asistentes de IA para negocios pequeños</title>
+<meta name="description" content="Aliado: asistentes de IA para negocios pequeños de México. Aliado para WhatsApp atiende a tus clientes, toma pedidos y cobra con CoDi sin comisión por cobro.">
 <style>
-  body { font-family: -apple-system, system-ui, Segoe UI, Arial, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1.5rem; line-height: 1.6; color: #1a1a1a; }
-  h1 { font-size: 1.8rem; }
+  :root { --texto: #1a1a1a; --suave: #555; --linea: #ddd; --acento: #0f766e; --fondo-tarjeta: #f5f7f6; }
+  body { font-family: -apple-system, system-ui, Segoe UI, Arial, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1.5rem; line-height: 1.6; color: var(--texto); background: #fff; }
+  h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.3rem; margin-top: 2.5rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.5rem; }
   a { color: #1a5fb4; }
-  footer { margin-top: 3rem; font-size: 0.9rem; color: #555; border-top: 1px solid #ddd; padding-top: 1rem; }
+  .lema { font-size: 1.1rem; color: var(--suave); margin-top: 0; }
+  .producto { background: var(--fondo-tarjeta); border: 1px solid var(--linea); border-radius: 12px; padding: 1.25rem 1.5rem; margin-top: 1.5rem; }
+  .producto h2 { margin-top: 0; }
+  .etiqueta { display: inline-block; font-size: 0.8rem; font-weight: 600; color: var(--acento); text-transform: uppercase; letter-spacing: 0.04em; }
+  footer { margin-top: 3rem; font-size: 0.9rem; color: var(--suave); border-top: 1px solid var(--linea); padding-top: 1rem; }
+  @media (prefers-color-scheme: dark) {
+    :root { --texto: #e8e8e8; --suave: #a8a8a8; --linea: #3a3a3a; --acento: #5eead4; --fondo-tarjeta: #1d2321; }
+    body { background: #121212; }
+    a { color: #8ab4f8; }
+  }
 </style>
 </head>
 <body>
-  <h1>Nabi</h1>
-  <p><strong>Asistente de voz para tareas de back-office</strong> -- consulta y actualiza pedidos en una hoja de cálculo, busca y crea contactos, y redacta correos, todo por voz.</p>
+  <h1>Aliado</h1>
+  <p class="lema">Asistentes de IA para negocios pequeños de México.</p>
 
-  <h2>Qué hace Nabi</h2>
-  <ul>
-    <li>Consulta el estado de un pedido en Google Sheets por voz.</li>
-    <li>Actualiza el estado de un pedido (con confirmación hablada explícita antes de escribir).</li>
-    <li>Busca un contacto por nombre en Google Contacts para redactar un correo.</li>
-    <li>Crea un contacto nuevo en Google Contacts cuando no existe.</li>
-  </ul>
+  <section class="producto">
+    <span class="etiqueta">Producto principal</span>
+    <h2>Aliado para WhatsApp</h2>
+    <p><strong>El asistente del WhatsApp de tu negocio:</strong> atiende a tus clientes, toma pedidos con tu catálogo y cobra con CoDi, sin comisión por cobro.</p>
+    <ul>
+      <li>Contesta a tus clientes a cualquier hora con tus instrucciones y tu catálogo.</li>
+      <li>Arma el pedido y calcula el total; tú decides si lo acepta solo o si lo apruebas primero.</li>
+      <li>Cobra con CoDi: la solicitud de pago llega a la app del banco de tu cliente y el dinero va directo a tu cuenta.</li>
+      <li>Te confirma el pago a ti y a tu cliente dentro del chat, sin revisar el banco.</li>
+      <li>Si tu cliente no tiene CoDi activado, le explica cómo activarlo en la app de su banco.</li>
+      <li>Te manda avisos de pedidos nuevos y un resumen del día por WhatsApp.</li>
+    </ul>
+    <p><a href="https://wa-agente-ciclo.jostoztado.workers.dev/ahorro">Calcula cuánto te ahorras en comisiones</a> · <a href="./aliado.html">Más sobre Aliado para WhatsApp</a></p>
+  </section>
 
-  <h2>Cómo accede a tus datos de Google</h2>
-  <p>Nabi corre como una aplicación de escritorio instalada localmente en tu computadora -- no hay un servidor central que reciba o almacene tus datos. Cuando autorizás a Nabi a acceder a tu cuenta de Google:</p>
-  <ul>
-    <li>Usa el flujo estándar de OAuth 2.0 de Google (el mismo que usás para "Iniciar sesión con Google" en cualquier otra app).</li>
-    <li>El token de acceso queda cifrado en tu propia máquina (Windows DPAPI), nunca se envía a nosotros.</li>
-    <li>Solo pide los permisos mínimos necesarios: leer/escribir hojas de cálculo específicas (Google Sheets) y leer/crear contactos (Google Contacts).</li>
-  </ul>
-  <p>Ver el detalle completo en la <a href="./privacy.html">Política de Privacidad</a>.</p>
+  <section class="producto">
+    <span class="etiqueta">Escritorio</span>
+    <h2>Nabi</h2>
+    <p><strong>Asistente de voz para tareas de back-office</strong> -- consulta y actualiza pedidos en una hoja de cálculo, busca y crea contactos, y redacta correos, todo por voz.</p>
 
-  <h2>Otros productos de Aliado</h2>
-  <p><a href="./aliado.html">Aliado para WhatsApp</a>: un asistente en el WhatsApp de negocios pequeños de México (atiende clientes, toma pedidos y avisa al dueño).</p>
+    <h3>Qué hace Nabi</h3>
+    <ul>
+      <li>Consulta el estado de un pedido en Google Sheets por voz.</li>
+      <li>Actualiza el estado de un pedido (con confirmación hablada explícita antes de escribir).</li>
+      <li>Busca un contacto por nombre en Google Contacts para redactar un correo.</li>
+      <li>Crea un contacto nuevo en Google Contacts cuando no existe.</li>
+    </ul>
+
+    <h3>Cómo accede a tus datos de Google</h3>
+    <p>Nabi corre como una aplicación de escritorio instalada localmente en tu computadora -- no hay un servidor central que reciba o almacene tus datos. Cuando autorizás a Nabi a acceder a tu cuenta de Google:</p>
+    <ul>
+      <li>Usa el flujo estándar de OAuth 2.0 de Google (el mismo que usás para "Iniciar sesión con Google" en cualquier otra app).</li>
+      <li>El token de acceso queda cifrado en tu propia máquina (Windows DPAPI), nunca se envía a nosotros.</li>
+      <li>Solo pide los permisos mínimos necesarios: leer/escribir hojas de cálculo específicas (Google Sheets) y leer/crear contactos (Google Contacts).</li>
+    </ul>
+    <p>Ver el detalle completo en la <a href="./privacy.html">Política de Privacidad</a>.</p>
+  </section>
 
   <footer>
-    Contacto: <a href="mailto:josuedirecto@gmail.com">josuedirecto@gmail.com</a><br>
-    <a href="./privacy.html">Política de Privacidad</a> · <a href="./aliado.html">Aliado para WhatsApp</a>
+    Contacto: <a href="mailto:hola@aliado.lat">hola@aliado.lat</a><br>
+    <a href="./aliado.html">Aliado para WhatsApp</a> · <a href="./aliado-privacidad.html">Aviso de privacidad (WhatsApp)</a> · <a href="./aliado-confianza.html">Confianza</a> · <a href="./privacy.html">Política de Privacidad (Nabi)</a>
   </footer>
 </body>
 </html>

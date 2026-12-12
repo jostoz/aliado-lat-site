@@ -17,16 +17,18 @@
 </head>
 <body>
   <h1>Confianza: qué promete Aliado y qué no</h1>
-  <p>Última actualización: 8 de diciembre de 2026. Aquí solo ponemos lo que el sistema hace hoy. Si algo todavía no existe, lo decimos.</p>
+  <p>Última actualización: 11 de diciembre de 2026. Aquí solo ponemos lo que el sistema hace hoy. Si algo todavía no existe, lo decimos.</p>
 
   <h2>Lo que sí hace</h2>
   <table>
     <tr><th>Promesa</th><th>Cómo funciona</th></tr>
-    <tr><td><strong>Tú decides lo importante</strong></td><td>Cada pedido lo acepta o lo rechaza el dueño del negocio. El asistente no confirma un pedido sin que el cliente haya visto el resumen exacto.</td></tr>
-    <tr><td><strong>El asistente no inventa cuentas</strong></td><td>La inteligencia artificial redacta y propone; los precios, totales y estados los calcula y valida el sistema con reglas fijas. Las preguntas del dueño («¿cuánto vendí esta semana?») se convierten en una consulta validada que ejecuta el sistema, no el modelo.</td></tr>
+    <tr><td><strong>Tú decides lo importante</strong></td><td>Cada negocio elige si acepta cada pedido o si se acepta solo cuando el cliente lo confirma. El asistente no confirma un pedido sin que el cliente haya visto el resumen exacto.</td></tr>
+    <tr><td><strong>El asistente no inventa cuentas</strong></td><td>La inteligencia artificial redacta y propone; los precios, totales, cobros y estados los calcula y valida el sistema con reglas fijas. Las preguntas del dueño («¿cuánto vendí esta semana?») se convierten en una consulta validada que ejecuta el sistema, no el modelo.</td></tr>
+    <tr><td><strong>El dinero no pasa por Aliado</strong></td><td>Con CoDi®, el pago va de la cuenta del cliente a la del negocio. Aliado solo pide el cobro y confirma que llegó.</td></tr>
+    <tr><td><strong>Un pago se reconoce una sola vez</strong></td><td>Cada aviso de pago se confirma consultando al procesador (pey) el estado, el monto exacto y la referencia del pedido. Si un pedido ya pagado recibe otro pago, se marca para que el negocio lo devuelva. Si un aviso se pierde, el sistema revisa los cobros pendientes cada 5 minutos.</td></tr>
     <tr><td><strong>Cada negocio ve lo suyo</strong></td><td>Toda consulta a la base de datos filtra por negocio y tiene pruebas automáticas que lo comprueban.</td></tr>
-    <tr><td><strong>Tus datos se pueden borrar</strong></td><td>Los mensajes se conservan 180 días y se borran solos. Puedes pedir el borrado antes: se elimina la ficha del contacto, sus mensajes, notas y tareas.</td></tr>
-    <tr><td><strong>Claves protegidas</strong></td><td>Los accesos a WhatsApp de cada negocio se guardan cifrados (AES-256-GCM), atados a ese negocio.</td></tr>
+    <tr><td><strong>Tus datos se pueden borrar</strong></td><td>Los mensajes se conservan 180 días y se borran solos. Puedes pedir el borrado antes: se eliminan la ficha del contacto, sus mensajes, notas, tareas y citas. Los pedidos y pagos se conservan para las cuentas del negocio (ver el aviso de privacidad).</td></tr>
+    <tr><td><strong>Claves protegidas</strong></td><td>Los accesos a WhatsApp y a los procesadores de pago de cada negocio se guardan cifrados (AES-256-GCM), atados a ese negocio.</td></tr>
     <tr><td><strong>Queda registro</strong></td><td>El sistema guarda qué decidió y qué acciones hizo el asistente en cada conversación.</td></tr>
     <tr><td><strong>Una persona siempre disponible</strong></td><td>Quien escribe puede pedir hablar con una persona en cualquier momento, y si el dueño escribe desde su propio WhatsApp Business, el asistente se calla en esa conversación.</td></tr>
   </table>
@@ -36,6 +38,8 @@
     <li><strong>Meta (WhatsApp):</strong> entrega y recibe los mensajes, según sus propias políticas.</li>
     <li><strong>Cloudflare:</strong> aloja el sistema y la base de datos.</li>
     <li><strong>Groq:</strong> procesa el texto de la conversación para redactar la respuesta. Según su documentación oficial, por defecto no retiene las peticiones de inferencia, y puede registrarlas hasta 30 días para resolver fallos o investigar abusos solo si ese registro no está desactivado. En nuestra cuenta está activado Zero Data Retention para inferencia, así que no se guardan. Sus servidores están en Estados Unidos.</li>
+    <li><strong>pey (Koshi):</strong> recibe el monto, el celular del cliente y la referencia del pedido para generar el cobro CoDi ante Banco de México, y nos avisa cuando se paga.</li>
+    <li><strong>Mercado Pago:</strong> solo si el negocio elige cobrar con Mercado Pago; el pago se hace en su página.</li>
   </ul>
   <p>No vendemos datos y no los usamos para entrenar modelos de inteligencia artificial.</p>
 
@@ -43,11 +47,12 @@
   <ul>
     <li>No contamos con auditorías externas ni certificaciones de seguridad.</li>
     <li>Hoy el panel de administración lo opera Aliado con una clave de operador; el acceso con una clave propia para cada negocio aún está en camino.</li>
-    <li>Aliado no cobra pagos ni emite facturas (CFDI) en el chat. Cuando lo haga, lo avisaremos aquí y en el aviso de privacidad antes de activarlo.</li>
-    <li>Depende de WhatsApp y de las reglas de Meta, que pueden cambiar.</li>
+    <li>Aliado no emite facturas (CFDI) ni hace devoluciones automáticas: las devoluciones las hace el negocio desde su banco.</li>
+    <li>El procesador de CoDi (pey) no informa si la notificación de cobro llegó al teléfono del cliente; por eso Aliado le pregunta al cliente a los pocos minutos si la recibió.</li>
+    <li>Depende de WhatsApp y de las reglas de Meta, y de CoDi y pey para los cobros; sus reglas pueden cambiar.</li>
   </ul>
 
-  <p>Más detalle en el <a href="./aliado-privacidad.html">aviso de privacidad</a>. Dudas o solicitudes: <a href="mailto:josuedirecto@gmail.com">josuedirecto@gmail.com</a>.</p>
+  <p>Más detalle en el <a href="./aliado-privacidad.html">aviso de privacidad</a>. Dudas o solicitudes: <a href="mailto:hola@aliado.lat">hola@aliado.lat</a>.</p>
 
   <footer>
     <a href="./index.html">Inicio</a> · <a href="./aliado.html">Aliado para WhatsApp</a> · <a href="./aliado-privacidad.html">Aviso de privacidad (WhatsApp)</a>
